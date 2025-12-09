@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASL Media</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <!-- HEADER ichida -->
+    <header>
+
+
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">ASLMEDIA.NET</div>
+
+                <!-- Burger button -->
+                <div class="burger" id="burgerBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <!-- Navigation links -->
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="boshsahifa.html">Bosh sahifa</a></li>
+                    <li><a href="Premyeralar.html">Premyeralar</a></li>
+                    <li><a href="Tarjimakino.html">tarjima Kinolar</a></li>
+                    <li><a href="mulrfilmlar.html">Multfilmlar</a></li>
+                </ul>
+
+                <!-- SEARCH FORM (O'ng tomonda) -->
+                <div class="search-form-container">
+                    <form class="search-form" id="searchForm">
+                        <div class="search-wrapper">
+                            <input type="search" id="searchInput" class="search-input" placeholder="   Izlash . . . "
+                                aria-label="Qidiruv">
+                            <button type="submit" class="search-btn" aria-label="Qidirish">
+                                <svg class="search-icon" viewBox="0 0 24 24">
+                                    <path
+                                        d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
+                                </svg>
+                            </button>
+                        </div>
+                    </form>
+
+                    <!-- Mobile Search Toggle (faqat mobileda) -->
+                    <button class="mobile-search-toggle" id="mobileSearchToggle" aria-label="Qidiruvni ochish">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
+                        </svg>
+                    </button>
+                </div>
+            </nav>
+
+
+        </div><br><br><br><br>
+
+
+
+
+        <!-- Hero section -->
+        <div id="carouselExampleCaptions" class="carousel slide">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="garoyibadvokatc.webp" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>G'aroyib advokat</h5>
+                        <p>Barcha qismlar 2022 Uzbek tilida O'zbekcha tarjima kino Full HD tas-ix skachat.</p>
+                    </div>
+                </div>
+                <div class="carousel-item ">
+                    <img src="yangipolitsiyachic.webp" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Yangi Politsiyachi</h5>
+                        <p>Barcha qismlar 2016 Uzbek tilida O'zbekcha tarjima kino Full HD tas-ix skachat.</p>
+                    </div>
+                </div>
+                <div class="carousel-item ">
+                    <img src="esrefruyac.webp" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Eshref va Ruya </h5>
+                        <p>Turk seriali Barcha qismlar O'zbek tilida 2025 Uzbekcha tarjima.</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Premyeralar bo'limi -->
+    <section class="premieres">
+        <div class="container">
+            <div class="premiere-header">
+                <h2 class="premiere-title">PREMYERALAR</h2>
+                <p class="premiere-subtitle">Issig'ida tomosha qilib oling! Hammasi bizda!</p>
+            </div>
+
+            <div class="quality-options">
+                <div class="quality-option">48bp</div>
+                <div class="quality-option">100bp</div>
+                <div class="quality-option">64-gem</div>
+            </div>
+
+            <div class="movies-grid">
+                <!-- Premyera kartalari -->
+                <a
+                    href="http://asilmedia.org/17071-eshref-va-ruya-eshrefning-royosi-esref-ruya-turk-seriali-barcha-qismlar-ozbek-tilida-2025-uzbekcha-tarjima.html">
+                    <div class="movie-card">
+                        <img src="esrefruya.webp" alt="">
+                        <div class="movie-info">
+                            <div class="movie-title">Eshref va Ruya Turk seriali Barcha qismlar O'zbek tilida...</div>
+                            <div class="movie-meta">
+                                <span>2025</span>
+                                <span class="quality-badge">HD</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+
+                <a
+                    href="http://asilmedia.org/14988-ajabtovur-ishlar-galati-narsalar-seriali-barcha-qismlar-ozbek-tilida-2016-uzbekcha-tarjima.html">
+                    <div class="movie-card">
+                        <img src="galatinarsalar.webp" alt="">
+                        <div class="movie-info">
+                            <div class="movie-title">G'alati narsalar</div>
+                            <div class="movie-meta">
+                                <span>2025</span>
+                                <span class="quality-badge">HD</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+
+                <a
+                    href="http://asilmedia.org/17734-kuchli-qiz-do-bong-son-koreya-seiali-barcha-qismlar-2017-uzbek-tilida-ozbekcha-tarjima-kino-full-hd-tas-ix-skachat.html">
+                    <div class="movie-card">
+                        <img src="kuchliqizdobong.webp" alt="">
+                        <div class="movie-info">
+                            <div class="movie-title">Kuchli qiz - Do Bong Son / Kuchli ayol - Do Bon Sun...</div>
+                            <div class="movie-meta">
+                                <span>2025</span>
+                                <span class="quality-badge">HD</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+
+
+                <a
+                    href="http://asilmedia.org/17632-kelajak-afsonalari-dc-seriali-barcha-qismlar-2016-uzbek-tilida-ozbekcha-tarjima-kino-full-hd-tas-ix-skachat.html">
+                    <div class="movie-card">
+                        <img src="kelajakafsonalri.webp" alt="">
+                        <div class="movie-info">
+                            <div class="movie-title">Kelajak afsonalari DC seriali Barcha qismlar...</div>
+                            <div class="movie-meta">
+                                <span>2025</span>
+                                <span class="quality-badge">HD</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+
+                <a
+                    href="http://asilmedia.org/17738-hayvonlar-shahri-2-premyera-multfilm-2025-uzbek-tilida-ozbekcha-tarjima-kino-xayvonlar-shaxri-ikki-zotopiya-zootopiya-full-hd-tas-ix-skachat.html">
+                    <div class="movie-card">
+                        <img src="hayvonlarshahri2.webp" alt="">
+                        <div class="movie-info">
+                            <div class="movie-title">Hayvonlar shahri 2 Premyera Multfilm Uzbek tilida...</div>
+                            <div class="movie-meta">
+                                <span>2025</span>
+                                <span class="quality-badge">HD</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Tarjima kinolar bo'limi -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">TARJIMA KINOLAR 2025</h2>
+                <a href="#" class="view-all">Barchasini ko'rish</a>
+            </div>
+
+            <div class="quality-options">
+                <div class="quality-option">48bp</div>
+                <div class="quality-option">720p</div>
+                <div class="quality-option">1080p</div>
+            </div>
+
+            <div class="movies-grid">
+                <!-- Tarjima kino kartalari -->
+
+                <a
+                    href="http://asilmedia.org/17574-yangi-politsiyachi-premyera-barcha-qismlar-militsiyachi-xodim-politsiya-hodimi-2018-2025-1-2-3-4-5-6-7-fasllar-uzbek-tilida-ozbekcha-tarjima-kino-full-hd-tas-ix-skachat.html">
+                    <div class="movie-card">
+                        <img src="yangipolitsiyachi.webp" alt="">
+                        <div class="movie-info">
+                            <div class="movie-title">Yangi politsiyachi Premyera Barcha qismlar...</div>
+                            <div class="movie-meta">
+                                <span>2025</span>
+                                <span class="quality-badge">HD</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+
+                <a
+                    href="http://asilmedia.org/17662-yirtqich-yomon-yerlar-yirtqich-ajal-dunyosi-2025-uzbek-tilida-ozbekcha-tarjima-kino-full-hd-tas-ix-skachat.html">
+                    <div class="movie-card">
+                        <img src="yirtqichyomonyerlar.webp" alt="">
+                        <div class="movie-info">
+                            <div class="movie-title">Yirtqich 6: Yomon yerlar...</div>
+                            <div class="movie-meta">
+                                <span>2025</span>
+                                <span class="quality-badge">HD</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+
+                <a
+                    href="http://asilmedia.org/17731-xatarli-tatil-2025-uzbek-tilida-ozbekcha-tarjima-kino-full-hd-tas-ix-skachat.html">
+                    <div class="movie-card">
+                        <img src="tatil.webp" alt="">
+                        <div class="movie-info">
+                            <div class="movie-title">Xatarli ta'til 2025 Uzbek tilida...</div>
+                            <div class="movie-meta">
+                                <span>2025</span>
+                                <span class="quality-badge">HD</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+                <a
+                    href="p://asilmedia.org/17676-soxta-shahar-haykallar-shahri-koreya-seiali-barcha-qismlar-2025-uzbek-tilida-ozbekcha-tarjima-kino-full-hd-tas-ix-skachat.html">
+                    <div class="movie-card">
+                        <img src="soxtashahar.webp" alt="">
+                        <div class="movie-info">
+                            <div class="movie-title">Soxta shahar / Haykallar shahri Koreya seiali...</div>
+                            <div class="movie-meta">
+                                <span>2002</span>
+                                <span class="quality-badge">HD</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+
+                <a
+                    href="http://asilmedia.org/17679-garoyib-advokat-gayrioddiy-advokat-u-vu-yong-vu-barcha-qismlar-2022-uzbek-tilida-ozbekcha-tarjima-kino-full-hd-tas-ix-skachat.html">
+                    <div class="movie-card">
+                        <img src="garoyibadvokat.webp" alt="">
+                        <div class="movie-info">
+                            <div class="movie-title">G'aroyib advokat / G'ayrioddiy advokat U...</div>
+                            <div class="movie-meta">
+                                <span>2025</span>
+                                <span class="quality-badge">HD</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+
+
+                <a
+                    href="http://asilmedia.org/17632-kelajak-afsonalari-dc-seriali-barcha-qismlar-2016-uzbek-tilida-ozbekcha-tarjima-kino-full-hd-tas-ix-skachat.html">
+                    <div class="movie-card">
+                        <img src="kelajakafsonalri.webp" alt="">
+                        <div class="movie-info">
+                            <div class="movie-title">Kelajak afsonalari DC seriali Barcha qismlar...</div>
+                            <div class="movie-meta">
+                                <span>2025</span>
+                                <span class="quality-badge">HD</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+
+
+                <a
+                    href="http://asilmedia.org/17502-hayvonlar-shahri-zootopiya-xayvonlar-shaxri-multserial-barcha-qismlar-2022-uzbek-tilida-ozbekcha-tarjima-kino-full-hd-tas-ix-skachat.html">
+                    <div class="movie-card">
+                        <img src="hayvonlarshahri1.webp" alt="">
+                        <div class="movie-info">
+                            <div class="movie-title">Hayvonlar shahri+ / Zootopiya+ / Xayvonlar...</div>
+                            <div class="movie-meta">
+                                <span>2025</span>
+                                <span class="quality-badge">HD</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+
+
+                <a
+                    href="http://asilmedia.org/17733-qirolicha-chorin-janob-qirolicha-2020-uzbek-tilida-ozbekcha-tarjima-kino-full-hd-tas-ix-skachat.html">
+                    <div class="movie-card">
+                        <img src="qirolichachorin.webp" alt="">
+                        <div class="movie-info">
+                            <div class="movie-title">Qirolicha Chorin / Janob Qirolicha...</div>
+                            <div class="movie-meta">
+                                <span>2025</span>
+                                <span class="quality-badge">HD</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+
+
+                <a
+                    href="http://asilmedia.org/17638-u-derriga-xush-kelibsiz-premyera-barcha-qismlar-2025-uzbek-tilida-derryga-xush-kelibsiz-derriga-hush-kelibsiz-masxaraboz-u-ono-ozbekcha-tarjima-kino-full-hd-tas-ix-skachat.html">
+                    <div class="movie-card">
+                        <img src="uderrigaxushkel.webp" alt="">
+                        <div class="movie-info">
+                            <div class="movie-title">U: Derriga Xush Kelibsiz Barcha qismlar...</div>
+                            <div class="movie-meta">
+                                <span>2025</span>
+                                <span class="quality-badge">HD</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+
+                <a
+                    href="http://asilmedia.org/17734-kuchli-qiz-do-bong-son-koreya-seiali-barcha-qismlar-2017-uzbek-tilida-ozbekcha-tarjima-kino-full-hd-tas-ix-skachat.html">
+                    <div class="movie-card">
+                        <img src="kuchliqizdobong.webp" alt="">
+                        <div class="movie-info">
+                            <div class="movie-title">Kuchli qiz - Do Bong Son / Kuchli ayol - Do Bon Sun...</div>
+                            <div class="movie-meta">
+                                <span>2025</span>
+                                <span class="quality-badge">HD</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Boshqa kinolar bo'limi -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">MULTFILMLAR <br> Bolalar va kattalar uchun</h2>
+                <a href="#" class="view-all">Barchasini ko'rish</a>
+            </div>
+
+            <div class="movies-grid">
+                <!-- Boshqa kino kartalari -->
+
+                <a href="http://asilmedia.org/10447-yoqimtoy-qushchalar-480p-multfilm-uzbek-tilida-2018.html">
+                    <div class="movie-card">
+                        <img src="yoqimtoyqush.jpg" alt="">
+                        <div class="movie-info">
+                            <div class="movie-title">Yoqimtoy qushchalar Multfilm Uzbek tilida 2018...</div>
+                            <div class="movie-meta">
+                                <span>2024</span>
+                                <span class="quality-badge">HD</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+
+                <a
+                    href="http://asilmedia.org/17738-hayvonlar-shahri-2-premyera-multfilm-2025-uzbek-tilida-ozbekcha-tarjima-kino-xayvonlar-shaxri-ikki-zotopiya-zootopiya-full-hd-tas-ix-skachat.html">
+                    <div class="movie-card">
+                        <img src="hayvonlarshahri2.webp" alt="">
+                        <div class="movie-info">
+                            <div class="movie-title">Hayvonlar shahri 2 Premyera Multfilm...</div>
+                            <div class="movie-meta">
+                                <span>2024</span>
+                                <span class="quality-badge">HD</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+                <a
+                    href="http://asilmedia.org/17432-asalari-maya-3-oltin-shar-mayya-asalari-3-qutqaruv-operatsiyasi-2021-uzbek-tilida-ozbekcha-tarjima-kino-full-hd-tas-ix-skachat.html">
+                    <div class="movie-card">
+                        <img src="maya3.webp" alt="">
+                        <div class="movie-info">
+                            <div class="movie-title">Asalari Maya 3: Oltin shar / Mayya asalari...</div>
+                            <div class="movie-meta">
+                                <span>2019</span>
+                                <span class="quality-badge">HD</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+
+
+                <a
+                    href="http://asilmedia.org/17394-yomon-yigitlar-2-bezori-bolalar-2-premyera-2025-uzbek-tilida-ozbekcha-tarjima-kino-full-hd-tas-ix-skachat.html">
+                    <div class="movie-card">
+                        <img src="yomonyigitlar.webp" alt="">
+                        <div class="movie-info">
+                            <div class="movie-title">Yomon yigitlar 2 / Bezori bolalar 2 Premyer...</div>
+                            <div class="movie-meta">
+                                <span>2024</span>
+                                <span class="quality-badge">HD</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+
+                <a
+                    href="http://asilmedia.org/17307-k-pop-jin-ovchilari-key-pop-iblis-ovchilari-2025-uzbek-tilida-ozbekcha-tarjima-kino-full-hd-tas-ix-skachat.html">
+                    <div class="movie-card">
+                        <img src="kpopjin.jpg" alt="">
+                        <div class="movie-info">
+                            <div class="movie-title">K-pop jin ovchilari / Key pop iblis ovchilari...</div>
+                            <div class="movie-meta">
+                                <span>2025</span>
+                                <span class="quality-badge">HD</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>ASL MEDIA.NET</h3>
+                    <p>Eng so'ngi va eng yaxshi kinolar va seriallar. Hammasi bir joyda!</p>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Kategoriyalar</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Kinolar</a></li>
+                        <li><a href="#">Seriallar</a></li>
+                        <li><a href="#">Premyeralar</a></li>
+                        <li><a href="#">Yangi qo'shilganlar</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Foydali havolalar</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Biz haqimizda</a></li>
+                        <li><a href="#">Kontaktlar</a></li>
+                        <li><a href="#">Qo'llab-quvvatlash</a></li>
+                        <li><a href="#">Maxfiylik siyosati</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="copyright">
+                &copy; 2025 ASL MEDIA.NET - Barcha huquqlar himoyalangan
+            </div>
+        </div>
+    </footer>
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
